@@ -1,7 +1,7 @@
 url: https://magi.duinocoin.com/statistics
-status: up
-code: 200
-responseTime: 7418
-lastUpdated: 2026-12-24T02:59:49.455Z
+status: down
+code: 502
+responseTime: 389
+lastUpdated: 2026-12-24T21:32:11.259Z
 startTime: 2024-08-13T05:45:20.404Z
 generator: Upptime <https://github.com/upptime/upptime>
